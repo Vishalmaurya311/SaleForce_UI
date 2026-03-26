@@ -7,7 +7,7 @@ A responsive UI built using HTML & CSS
 <h2>📸 Project Preview</h2>
 
 <p align="center">
-  <img src="project-output.png" width="800"/>
+  <img src="Screenshot 2026-03-22 114756.png" width="800"/>
 </p>
 
 <h2>✨ Features</h2>
